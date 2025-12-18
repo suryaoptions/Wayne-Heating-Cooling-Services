@@ -1,0 +1,7 @@
+{
+  "name": "Wayne Heating & Cooling Services",
+  "description": "Professional HVAC solutions in Wayne, NJ. Specialized in AC repair, heating installation, and preventive maintenance with AI-powered home comfort visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
